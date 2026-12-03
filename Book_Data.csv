@@ -1,0 +1,391 @@
+Book_ID,Title,Author,Category,Type,Rack,Shelf,Position
+CS001,Java Programming,"Ken Arnold, James Gosling, David Holmes",Computer Science,Programming Language,R1,S1,P1
+CS002,Reinforcement Learning with Python,"Abhishek Nandy, Manisha Biswas",Computer Science,Programming Language,R1,S1,P2
+CS003,CP/M Assembly,Ken Barbier,Computer Science,Programming Language,R1,S1,P3
+CS004,JavaScript,David Flanagan,Computer Science,Programming Language,R1,S1,P4
+CS005,PHP MySQL and Web Development,Robin Nixon,Computer Science,Programming Language,R1,S1,P5
+CS006,Exploring JavaScript,Axel Rauschmayer,Computer Science,Programming Language,R1,S1,P6
+CS007,Java OOP Development,Xiaoping Jia,Computer Science,Programming Language,R1,S1,P7
+CS008,The Little Schemer,"Daniel P. Friedman, Matthias Felleisen",Computer Science,Programming Language,R1,S1,P8
+CS009,Python Developer's Handbook,Andre Lessa,Computer Science,Programming Language,R1,S1,P9
+CS010,Python,Mark Lutz,Computer Science,Programming Language,R1,S1,P10
+CS011,OOP with Java,"Barry J. Holmes, Daniel T. Joyce",Computer Science,Programming Language,R1,S1,P1
+CS012,C++ Primer,"Stanley B. Lippman, JosÃ©e Lajoie, Barbara E. Moo",Computer Science,Programming Language,R1,S2,P2
+CS013,C++ Programming,Bjarne Stroustrup,Computer Science,Programming Language,R1,S2,P3
+CS014,C++ Programming Practice,Bjarne Stroustrup,Computer Science,Programming Language,R1,S2,P4
+CS015,C++ Fundamentals,Tony Gaddis,Computer Science,Programming Language,R1,S2,P5
+CS016,C++ Game Programming,Michael Dawson,Computer Science,Programming Language,R1,S2,P6
+CS017,Python Crash Course,Eric Matthes,Computer Science,Programming Language,R1,S2,P7
+CS018,Automate with Python,Al Sweigart,Computer Science,Programming Language,R1,S2,P8
+CS019,Learning Python,Mark Lutz,Computer Science,Programming Language,R1,S2,P9
+CS020,Head First Python,Paul Barry,Computer Science,Programming Language,R1,S2,P10
+CS021,PHP and MySQL Development,"Luke Welling, Laura Thomson",Computer Science,Programming Language,R1,S3,P1
+CS022,PHP Objects and Patterns,Matt Zandstra,Computer Science,Programming Language,R1,S3,P2
+CS023,Modern PHP,Josh Lockhart,Computer Science,Programming Language,R1,S3,P3
+CS024,PHP Web Development,Jon Duckett,Computer Science,Programming Language,R1,S3,P4
+CS025,Learning SQL,Alan Beaulieu,Computer Science,Programming Language,R1,S3,P5
+CS026,SQL Cookbook,Anthony Molinaro,Computer Science,Programming Language,R1,S3,P6
+CS027,SQL in 10 Minutes,Ben Forta,Computer Science,Programming Language,R1,S3,P7
+CS028,Practical SQL,Anthony DeBarros,Computer Science,Programming Language,R1,S3,P8
+CS029,HTML and CSS,Jon Duckett,Computer Science,Programming Language,R1,S3,P9
+CS030,Learning Web Design,Jennifer Niederst Robbins,Computer Science,Programming Language,R1,S3,P10
+CS031,Computer Science,J. Glenn Brookshear,Computer Science,Theory,R1,S4,P1
+CS032,Algorithms,Robert Sedgewick,Computer Science,Theory,R1,S4,P2
+CS033,Data Structures,Seymour Lipschutz,Computer Science,Theory,R1,S4,P3
+CS034,Operating Systems,William Stallings,Computer Science,Theory,R1,S4,P4
+CS035,Computer Networks,Andrew Tanenbaum,Computer Science,Theory,R1,S4,P5
+CS036,Database Systems,Thomas Connolly,Computer Science,Theory,R1,S4,P6
+CS037,Software Engineering,Ian Sommerville,Computer Science,Theory,R1,S4,P7
+CS038,Computer Architecture,John L. Hennessy,Computer Science,Theory,R1,S4,P8
+CS039,Artificial Intelligence,Patrick Winston,Computer Science,Theory,R1,S4,P9
+CS040,Discrete Mathematics,Kenneth Rosen,Computer Science,Theory,R1,S4,P10
+CS041,Theory of Computation,Michael Sipser,Computer Science,Theory,R1,S5,P1
+CS042,Computer Organization,Carl Hamacher,Computer Science,Theory,R1,S5,P2
+CS043,Digital Logic,M. Morris Mano,Computer Science,Theory,R1,S5,P3
+CS044,Compiler Design,A. V. Aho,Computer Science,Theory,R1,S5,P4
+CS045,Computer Graphics,Donald Hearn,Computer Science,Theory,R1,S5,P5
+CS046,Cybersecurity,William Stallings,Computer Science,Theory,R1,S5,P6
+CS047,Information Systems,Ralph Stair,Computer Science,Theory,R1,S5,P7
+CS048,Computer Fundamentals,Peter Norton,Computer Science,Theory,R1,S5,P8
+CS049,Data Communication,Behrouz Forouzan,Computer Science,Theory,R1,S5,P9
+CS050,System Analysis,James Senn,Computer Science,Theory,R1,S5,P10
+CS051,Computer Ethics,Deborah Johnson,Computer Science,Theory,R1,S6,P1
+CS052,Human-Computer Interaction,Alan Dix,Computer Science,Theory,R1,S6,P2
+CS053,Machine Learning,Tom Mitchell,Computer Science,Theory,R1,S6,P3
+CS054,Information Theory,Claude Shannon,Computer Science,Theory,R1,S6,P4
+CS055,Numerical Methods,Richard Burden,Computer Science,Theory,R1,S6,P5
+CS056,Parallel Computing,Barry Wilkinson,Computer Science,Theory,R1,S6,P6
+CS057,Distributed Systems,Andrew Tanenbaum,Computer Science,Theory,R1,S6,P7
+CS058,Cloud Computing,Thomas Erl,Computer Science,Theory,R1,S6,P8
+CS059,Computer Vision,David Forsyth,Computer Science,Theory,R1,S6,P9
+CS060,Cryptography,William Stallings,Computer Science,Theory,R1,S6,P10
+PHY001 ,Physics: Principles with Applications,Douglas C. Giancoli,Physics,General Physics,R2,S1,P1
+PHY002,Physics,John D. Cutnell,Physics,General Physics,R2,S1,P2
+PHY003,Applied Physics,Dale Ewen,Physics,General Physics,R2,S1,P3
+PHY004,Physics for Scientists and Engineers,Douglas C. Giancoli,Physics,General Physics,R2,S1,P4
+PHY005,Physics for Scientists and Engineers,Richard Wolfson,Physics,General Physics,R2,S1,P5
+PHY006,Technical Physics,Frederick Bueche,Physics,General Physics,R2,S1,P6
+PHY007,Physics Quick Study,BarCharts,Physics,General Physics,R2,S1,P7
+PHY008,Conceptual Physical Science,Paul G. Hewitt,Physics,General Physics,R2,S1,P8
+PHY009,Applied Physics,Arthur Beiser,Physics,General Physics,R2,S1,P9
+PHY010,Physics for Scientists and Engineers,Paul A. Tipler,Physics,General Physics,R2,S1,P10
+PHY011,Classical Mechanics,Tom W. B. Kibble,Physics,Mechanics,R2,S1,P1
+PHY012,Engineering Dynamics,N. Jeremy Kasdin,Physics,Mechanics,R2,S2,P2
+PHY013,Classical Dynamics of Particles and Systems,Stephen T. Thornton,Physics,Mechanics,R2,S2,P3
+PHY014,Engineering Mechanics: Dynamics,J. L. Meriam,Physics,Mechanics,R2,S2,P4
+PHY015,Principles of Dynamics,Donald T. Greenwood,Physics,Mechanics,R2,S2,P5
+PHY016,Engineering Mechanics: Statics and Dynamics,Russell C. Hibbeler,Physics,Mechanics,R2,S2,P6
+PHY017,Vector Mechanics for Engineers,Ferdinand Beer,Physics,Mechanics,R2,S2,P7
+PHY018,Fast Car Physics,Chuck Edmondson,Physics,Mechanics,R2,S2,P8
+PHY019,Projectile Dynamics in Sport,Colin White,Physics,Mechanics,R2,S2,P9
+PHY020,The Physics of Baseball,Robert K. Adair,Physics,Mechanics,R2,S2,P10
+PHY021,An Introduction to Thermal Physics,Daniel V. Schroeder,Physics,Thermodynamics,R2,S3,P1
+PHY022,Thermodynamics for Dummies,Mike Pauken,Physics,Thermodynamics,R2,S3,P2
+PHY023,Thermal Physics,Charles Kittel,Physics,Thermodynamics,R2,S3,P3
+PHY024,The Laws of Thermodynamics,Peter Atkins,Physics,Thermodynamics,R2,S3,P4
+PHY025,Thermodynamics,Enrico Fermi,Physics,Thermodynamics,R2,S3,P5
+PHY026,Fundamentals of Thermodynamics,Claus Borgnakke,Physics,Thermodynamics,R2,S3,P6
+PHY027,Understanding Thermodynamics,H. C. Van Ness,Physics,Thermodynamics,R2,S3,P7
+PHY028,Thermodynamics and Thermostatistics,Herbert B. Callen,Physics,Thermodynamics,R2,S3,P8
+PHY029,A Student's Guide to Entropy,Don S. Lemons,Physics,Thermodynamics,R2,S3,P9
+PHY030,Statistical Mechanics,R. K. Pathria,Physics,Thermodynamics,R2,S3,P10
+PHY031,Electricity and Magnetism,Edward M. Purcell,Physics,Electricity and Magnetism,R2,S4,P1
+PHY032,Advanced Engineering Electromagnetics,Constantine A. Balanis,Physics,Electricity and Magnetism,R2,S4,P2
+PHY033,Introduction to Electrodynamics,David J. Griffiths,Physics,Electricity and Magnetism,R2,S4,P3
+PHY034,Elements of Electromagnetics,Matthew Sadiku,Physics,Electricity and Magnetism,R2,S4,P4
+PHY035,Basic Electricity,Milton Gussow,Physics,Electricity and Magnetism,R2,S4,P5
+PHY036,Electricity Demystified,Stan Gibilisco,Physics,Electricity and Magnetism,R2,S4,P6
+PHY037,Modern Electrodynamics,Andrew Zangwill,Physics,Electricity and Magnetism,R2,S4,P7
+PHY038,Foundations of Classical Electrodynamics,F. W. Hehl,Physics,Electricity and Magnetism,R2,S4,P8
+PHY039,Fundamentals of Applied Electromagnetics,Fawwaz T. Ulaby,Physics,Electricity and Magnetism,R2,S4,P9
+PHY040,Magnetism and Magnetic Materials,J. M. D. Coey,Physics,Electricity and Magnetism,R2,S4,P10
+PHY041,QED: The Strange Theory of Light and Matter,Richard P. Feynman,Physics,Modern and Quantum Physics,R2,S5,P1
+PHY042,The Large Hadron Collider,Don Lincoln,Physics,Modern and Quantum Physics,R2,S5,P2
+PHY043,Quantum Fields and Strings,Pierre Deligne,Physics,Modern and Quantum Physics,R2,S5,P3
+PHY044,The Quantum Ten,Sheilla Jones,Physics,Modern and Quantum Physics,R2,S5,P4
+PHY045,Introduction to General Relativity,Ronald Adler,Physics,Modern and Quantum Physics,R2,S5,P5
+PHY046,Modern Physics,John Morrison,Physics,Modern and Quantum Physics,R2,S5,P6
+PHY047,The Physics of Solar Cells,Jenny Nelson,Physics,Modern and Quantum Physics,R2,S5,P7
+PHY048,Introduction to Solid State Physics,Charles Kittel,Physics,Modern and Quantum Physics,R2,S5,P8
+PHY049,Solid State Physics,Neil W. Ashcroft,Physics,Modern and Quantum Physics,R2,S5,P9
+PHY050,Physics of Semiconductor Devices,Simon M. Sze,Physics,Modern and Quantum Physics,R2,S5,P10
+PHY051,Fundamentals of Photonics,Bahaa E. A. Saleh,Physics,Optics and Waves,R2,S6,P1
+PHY052,Modern Classical Optics,Geoffrey Brooker,Physics,Optics and Waves,R2,S6,P2
+PHY053,Light: A Very Short Introduction,Ian A. Walmsley,Physics,Optics and Waves,R2,S6,P3
+PHY054,Principles of Optics,Max Born,Physics,Optics and Waves,R2,S6,P4
+PHY055,Physics of Photonic Devices,Shun Lien Chuang,Physics,Optics and Waves,R2,S6,P5
+PHY056,An Introduction to Waves,Roger Knobel,Physics,Optics and Waves,R2,S6,P6
+PHY057,Theoretical Acoustics,Philip M. Morse,Physics,Optics and Waves,R2,S6,P7
+PHY058,Blip Ping and Buzz,Mark Denny,Physics,Optics and Waves,R2,S6,P8
+PHY059,Laser Diode Basics,Haiyin Sun,Physics,Optics and Waves,R2,S6,P9
+PHY060,The Simple Science of Flight,Henk Tennekes,Physics,Optics and Waves,R2,S6,P10
+MA001,Calculus,Michael Spivak,Mathematics,Calculus,R3,S1,P1
+MA002,Calculus,Gilbert Strang,Mathematics,Calculus,R3,S1,P2
+MA003,Calculus,Tom M. Apostol,Mathematics,Calculus,R3,S1,P3
+MA004,Calculus,James Stewart,Mathematics,Calculus,R3,S1,P4
+MA005,Calculus,Ron Larson,Mathematics,Calculus,R3,S1,P5
+MA006,A First Course in Calculus,Serge Lang,Mathematics,Calculus,R3,S1,P6
+MA007,Calculus: Early Transcendentals,Jon Rogawski,Mathematics,Calculus,R3,S1,P7
+MA008,Beginning Calculus,Elliott Mendelson,Mathematics,Calculus,R3,S1,P8
+MA009,Advanced Calculus,Harold M. Edwards,Mathematics,Calculus,R3,S1,P9
+MA010,Calculus with Trigonometry,John H. Saxon,Mathematics,Calculus,R3,S1,P10
+MA011,Schaum's Calculus,Elliott Mendelson,Mathematics,Calculus,R3,S1,P1
+MA012,Advanced Calculus,Robert Wrede,Mathematics,Calculus,R3,S2,P2
+MA013,Calculus Problems,W. Michael Kelley,Mathematics,Calculus,R3,S2,P3
+MA014,Calculus 1,BarCharts,Mathematics,Calculus,R3,S2,P4
+MA015,Calculus 2,BarCharts,Mathematics,Calculus,R3,S2,P5
+MA016,Calculus of Variations,Daniel Liberzon,Mathematics,Calculus,R3,S2,P6
+MA017,Elementary Analysis,Kenneth A. Ross,Mathematics,Calculus,R3,S2,P7
+MA018,Understanding Analysis,Stephen Abbott,Mathematics,Calculus,R3,S2,P8
+MA019,How to Think About Analysis,Lara Alcock,Mathematics,Calculus,R3,S2,P9
+MA020,Principles of Mathematical Analysis,Walter Rudin,Mathematics,Calculus,R3,S2,P10
+MA021,College Algebra,John W. Coburn,Mathematics,Algebra,R3,S3,P1
+MA022,Beginning Algebra,Richard N. Aufmann,Mathematics,Algebra,R3,S3,P2
+MA023,Algebra Part 1,BarCharts,Mathematics,Algebra,R3,S3,P3
+MA024,E-Z Algebra,Douglas Downing,Mathematics,Algebra,R3,S3,P4
+MA025,College Algebra,Margaret L. Lial,Mathematics,Algebra,R3,S3,P5
+MA026,Algebra 2,Meg Clemens,Mathematics,Algebra,R3,S3,P6
+MA027,Algebra and Trigonometry,Michael Sullivan,Mathematics,Algebra,R3,S3,P7
+MA028,Linear Algebra,Gilbert Strang,Mathematics,Algebra,R3,S3,P8
+MA029,Introduction to Linear Algebra,Gilbert Strang,Mathematics,Algebra,R3,S3,P9
+MA030,Linear Algebra and Its Applications,David C. Lay,Mathematics,Algebra,R3,S3,P10
+MA031,Abstract Algebra,David S. Dummit,Mathematics,Algebra,R3,S4,P1
+MA032,Contemporary Abstract Algebra,Joseph Gallian,Mathematics,Algebra,R3,S4,P2
+MA033,Algebra,Michael Artin,Mathematics,Algebra,R3,S4,P3
+MA034,Algebra,Serge Lang,Mathematics,Algebra,R3,S4,P4
+MA035,Matrix Theory,Joel N. Franklin,Mathematics,Algebra,R3,S4,P5
+MA036,Matrix Analysis,Roger A. Horn,Mathematics,Algebra,R3,S4,P6
+MA037,Matrix Methods,Richard Bronson,Mathematics,Algebra,R3,S4,P7
+MA038,Coding the Matrix,Philip N. Klein,Mathematics,Algebra,R3,S4,P8
+MA039,Linear Algebra,Otto Bretscher,Mathematics,Algebra,R3,S4,P9
+MA040,Algebra Essentials,Chris McMullen,Mathematics,Algebra,R3,S4,P10
+MA041,Discrete Mathematics,Susanna S. Epp,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P1
+MA042,How to Prove It,Daniel J. Velleman,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P2
+MA043,Q.E.D.,Burkard Polster,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P3
+MA044,The Stanford Mathematics Problem Book,G. Polya,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P4
+MA045,Discrete Mathematics,Kenneth Rosen,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P5
+MA046,Mathematical Reasoning,Peggy A. House,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P6
+MA047,Mathematical Logic,Herbert B. Enderton,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P7
+MA048,Proofs and Refutations,Imre Lakatos,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P8
+MA049,Problem-Solving Strategies,Arthur Engel,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P9
+MA050,Mathematical Circles,Dmitri Fomin,Mathematics,Discrete Mathematics & Reasoning,R3,S5,P10
+MA051,The Mathematical Universe,William Dunham,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P1
+MA052,A Mathematical Introduction to Logic,Herbert B. Enderton,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P2
+MA053,Mathematics for Computer Science,Eric Lehman,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P3
+MA054,The Art of Problem Solving,Richard Rusczyk,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P4
+MA055,Mathematical Apocrypha,Steven G. Krantz,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P5
+MA056,A Cabinet of Mathematical Curiosities,Ian Stewart,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P6
+MA057,The Mathematical Experience,Philip J. Davis,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P7
+MA058,Mathematical Notation,Edward R. Scheinerman,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P8
+MA059,The Concise Oxford Dictionary of Mathematics,Christopher Clapham,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P9
+MA060,Discrete Mathematics with Applications,Susanna S. Epp,Mathematics,Discrete Mathematics & Reasoning,R3,S6,P10
+RH001,RH002,RH003,RH004,RH005,R4,S1,P1
+RH002,Alexander Hamilton,Ron Chernow,Religion & Humanities,Biography & Memoir,R4,S1,P2
+RH003,Night,Elie Wiesel,Religion & Humanities,Biography & Memoir,R4,S1,P3
+RH004,Unbroken,Laura Hillenbrand,Religion & Humanities,Biography & Memoir,R4,S1,P4
+RH005,Into Thin Air,Jon Krakauer,Religion & Humanities,Biography & Memoir,R4,S1,P5
+RH006,Gifted Hands,Ben Carson,Religion & Humanities,Biography & Memoir,R4,S1,P6
+RH007,Wild,Cheryl Strayed,Religion & Humanities,Biography & Memoir,R4,S1,P7
+RH008,Into the Wild,Jon Krakauer,Religion & Humanities,Biography & Memoir,R4,S1,P8
+RH009,Seven Women,Eric Metaxas,Religion & Humanities,Biography & Memoir,R4,S1,P9
+RH010,In Order to Live,Yeonmi Park,Religion & Humanities,Biography & Memoir,R4,S1,P10
+RH011,My Life on the Road,Gloria Steinem,Religion & Humanities,Biography & Memoir,R4,S1,P1
+RH012,Black Boy,Richard Wright,Religion & Humanities,Biography & Memoir,R4,S2,P2
+RH013,Surprised by Joy,C. S. Lewis,Religion & Humanities,Biography & Memoir,R4,S2,P3
+RH014,Girl Interrupted,Susanna Kaysen,Religion & Humanities,Biography & Memoir,R4,S2,P4
+RH015,Survival in Auschwitz,Primo Levi,Religion & Humanities,Biography & Memoir,R4,S2,P5
+RH016,The World of Yesterday,Stefan Zweig,Religion & Humanities,Biography & Memoir,R4,S2,P6
+RH017,Autobiography of Malcolm X,Malcolm X,Religion & Humanities,Biography & Memoir,R4,S2,P7
+RH018,Dreams from My Father,Barack Obama,Religion & Humanities,Biography & Memoir,R4,S2,P8
+RH019,12 Years a Slave,Solomon Northup,Religion & Humanities,Biography & Memoir,R4,S2,P9
+RH020,Angela Davis: An Autobiography,Angela Davis,Religion & Humanities,Biography & Memoir,R4,S2,P10
+RH021,The Art of War,Sun Tzu,Religion & Humanities,History,R4,S3,P1
+RH022,The Book of Five Rings,Miyamoto Musashi,Religion & Humanities,History,R4,S3,P2
+RH023,Strategy: A History,Lawrence Freedman,Religion & Humanities,History,R4,S3,P3
+RH024,The Phoenix Program,Douglas Valentine,Religion & Humanities,History,R4,S3,P4
+RH025,The Easter Offensive Vol. 1,Albert Grandolini,Religion & Humanities,History,R4,S3,P5
+RH026,The Easter Offensive Vol. 2,Albert Grandolini,Religion & Humanities,History,R4,S3,P6
+RH027,Born on the Fourth of July,Ron Kovic,Religion & Humanities,History,R4,S3,P7
+RH028,Stolen Valor,B. G. Burkett,Religion & Humanities,History,R4,S3,P8
+RH029,Napoleon's Russian Campaign,Richard K. Riehn,Religion & Humanities,History,R4,S3,P9
+RH030,Sea Power and the War of 1812,Alfred Thayer Mahan,Religion & Humanities,History,R4,S3,P10
+RH031,The March on Moscow,Paul Britten Austin,Religion & Humanities,History,R4,S4,P1
+RH032,The Age of Fighting Sail,C. S. Forester,Religion & Humanities,History,R4,S4,P2
+RH033,Thus Fell Tecumseh,Frank E. Kuron,Religion & Humanities,History,R4,S4,P3
+RH034,The Second Revolution,Rainier Chapter,Religion & Humanities,History,R4,S4,P4
+RH035,The Dawn's Early Light,Walter Lord,Religion & Humanities,History,R4,S4,P5
+RH036,The Four Wars of 1812,D. Peter MacLeod,Religion & Humanities,History,R4,S4,P6
+RH037,The First World War,John Keegan,Religion & Humanities,History,R4,S4,P7
+RH038,The Proud Tower,Barbara W. Tuchman,Religion & Humanities,History,R4,S4,P8
+RH039,The Zimmermann Telegram,Barbara W. Tuchman,Religion & Humanities,History,R4,S4,P9
+RH040,A Theory of the Drone,GrÃ©goire Chamayou,Religion & Humanities,History,R4,S4,P10
+RH041,Welcome to Islam,Mustafa Umar,Religion & Humanities,Islam,R4,S5,P1
+RH042,Islam: The Straight Path,John L. Esposito,Religion & Humanities,Islam,R4,S5,P2
+RH043,Quran: English Translation,Talal Itani,Religion & Humanities,Islam,R4,S5,P3
+RH044,Muhammad Messenger of Allah,Qadi Iyad,Religion & Humanities,Islam,R4,S5,P4
+RH045,DUAs for Success,IqraSense,Religion & Humanities,Islam,R4,S5,P5
+RH046,The Hadith,Bill Warner,Religion & Humanities,Islam,R4,S5,P6
+RH047,Acts of Faith,Eboo Patel,Religion & Humanities,Islam,R4,S5,P7
+RH048,Beyond Fundamentalism,Reza Aslan,Religion & Humanities,Islam,R4,S5,P8
+RH049,The Sufi Book of Life,Neil Douglas-Klotz,Religion & Humanities,Islam,R4,S5,P9
+RH050,Hadith: Muhammad's Legacy,Jonathan A. C. Brown,Religion & Humanities,Islam,R4,S5,P10
+RH051,Daily Wisdom,Abdur Raheem Kidwai,Religion & Humanities,Islam,R4,S6,P1
+RH052,Peak of Eloquence,Ali ibn Abu-Talib,Religion & Humanities,Islam,R4,S6,P2
+RH053,Hadith Nomenclature Primers,Ibn Hajar,Religion & Humanities,Islam,R4,S6,P3
+RH054,Divine Sayings,Muhyiddin Ibn Arabi,Religion & Humanities,Islam,R4,S6,P4
+RH055,A Textbook of Hadith Studies,Mohammad Hashim Kamali,Religion & Humanities,Islam,R4,S6,P5
+RH056,An-Nawawi's Forty Hadith,Imam Yahya An Nawawi,Religion & Humanities,Islam,R4,S6,P6
+RH057,Prophetic Virtues & Miracles,Muhammad Tahir-ul-Qadri,Religion & Humanities,Islam,R4,S6,P7
+RH058,A Manual of Hadith,Maulana Muhammad Ali,Religion & Humanities,Islam,R4,S6,P8
+RH059,Hadith as Scripture,Aisha Y. Musa,Religion & Humanities,Islam,R4,S6,P9
+RH060,Bulugh Al-Maram,Al-Hafiz Ibn Hajar Al-Asqalani,Religion & Humanities,Islam,R4,S6,P10
+NOV001,The Martian,Andy Weir,Novels,"Mystery, Thriller & Suspense",R5,S1,P1
+NOV002,Rogue Lawyer,John Grisham,Novels,"Mystery, Thriller & Suspense",R5,S1,P2
+NOV003,The Survivor (A Mitch Rapp Novel),Vince Flynn,Novels,"Mystery, Thriller & Suspense",R5,S1,P3
+NOV004,Career of Evil (Cormoran Strike),Robert Galbraith,Novels,"Mystery, Thriller & Suspense",R5,S1,P4
+NOV005,The Girl on the Train,Paula Hawkins,Novels,"Mystery, Thriller & Suspense",R5,S1,P5
+NOV006,The Bazaar of Bad Dreams: Stories,Stephen King,Novels,"Mystery, Thriller & Suspense",R5,S1,P6
+NOV007,The Crossing (Bosch),Michael Connelly,Novels,"Mystery, Thriller & Suspense",R5,S1,P7
+NOV008,To Kill a Mockingbird,Harper Lee,Novels,"Mystery, Thriller & Suspense",R5,S1,P8
+NOV009,The Murder House,James Patterson,Novels,"Mystery, Thriller & Suspense",R5,S1,P9
+NOV010,The Guilty (Will Robie),David Baldacci,Novels,"Mystery, Thriller & Suspense",R5,S1,P10
+NOV011,Dragon Fall,Katie MacAlister,Novels,Science Fiction & Fantasy,R5,S1,P1
+NOV012,Dragon Storm,Katie MacAlister,Novels,Science Fiction & Fantasy,R5,S2,P2
+NOV013,The Misshapes: Annihilation Day,Alex Flynn,Novels,Science Fiction & Fantasy,R5,S2,P3
+NOV014,Ex-Heroes,Peter Clines,Novels,Science Fiction & Fantasy,R5,S2,P4
+NOV015,The Posterchildren: Origins (Volume 1),Kitty Burroughs,Novels,Science Fiction & Fantasy,R5,S2,P5
+NOV016,The She-Hulk Diaries,Marta Acosta,Novels,Science Fiction & Fantasy,R5,S2,P6
+NOV017,Masters' Mysterium: Las Vegas (Volume 2),R. R. Reynolds,Novels,Science Fiction & Fantasy,R5,S2,P7
+NOV018,Burn Baby Burn: A Supervillain Novel (Volume 1),James Maxey,Novels,Science Fiction & Fantasy,R5,S2,P8
+NOV019,Doc Savage: Skull Island,Will Murray,Novels,Science Fiction & Fantasy,R5,S2,P9
+NOV020,The Sword of Shannara,Terry Brooks,Novels,Science Fiction & Fantasy,R5,S2,P10
+NOV021,For Elise,Sarah M. Eden,Novels,Romance,R5,S3,P1
+NOV022,Almost Heaven,Judith McNaught,Novels,Romance,R5,S3,P2
+NOV023,Longing,Mary Balogh,Novels,Romance,R5,S3,P3
+NOV024,The Duke's Disaster,Grace Burrowes,Novels,Romance,R5,S3,P4
+NOV025,The Art of Sinning (The Sinful Suitors),Sabrina Jeffries,Novels,Romance,R5,S3,P5
+NOV026,If He's Noble (Wherlockes),Hannah Howell,Novels,Romance,R5,S3,P6
+NOV027,Conquer the Night,Heather Graham,Novels,Romance,R5,S3,P7
+NOV028,Here Burns My Candle: A Novel,Liz Curtis Higgs,Novels,Romance,R5,S3,P8
+NOV029,Highland Surrender,Tracy Brogan,Novels,Romance,R5,S3,P9
+NOV030,Cast in Ice,Laura Landon,Novels,Romance,R5,S3,P10
+NOV031,A Work in Progress: A Memoir,Connor Franta,Novels,Humor & Entertainment,R5,S4,P1
+NOV032,Wildflower,Drew Barrymore,Novels,Humor & Entertainment,R5,S4,P2
+NOV033,Be Prepared,Gary Greenberg,Novels,Humor & Entertainment,R5,S4,P3
+NOV034,Bossypants,Tina Fey,Novels,Humor & Entertainment,R5,S4,P4
+NOV035,The Fairy Tale Girl,Susan Branch,Novels,Humor & Entertainment,R5,S4,P5
+NOV036,Metal Cats,Alexandra Crockett,Novels,Humor & Entertainment,R5,S4,P6
+NOV037,Shake,Carli Davidson,Novels,Humor & Entertainment,R5,S4,P7
+NOV038,Dog Shaming,Pascale Lemire,Novels,Humor & Entertainment,R5,S4,P8
+NOV039,Lunchbox Jokes: Animals,Deana Gunn,Novels,Humor & Entertainment,R5,S4,P9
+NOV040,Tails from the Booth,Lynn Terry,Novels,Humor & Entertainment,R5,S4,P10
+NOV041,M Train,Patti Smith,Novels,Literature & Fiction,R5,S5,P1
+NOV042,The Nightingale,Kristin Hannah,Novels,Literature & Fiction,R5,S5,P2
+NOV043,City on Fire: A novel,Garth Risk Hallberg,Novels,Literature & Fiction,R5,S5,P3
+NOV044,Fates and Furies: A Novel,Lauren Groff,Novels,Literature & Fiction,R5,S5,P4
+NOV045,Go Set a Watchman: A Novel,Harper Lee,Novels,Literature & Fiction,R5,S5,P5
+NOV046,The Art of Memoir,Mary Karr,Novels,Literature & Fiction,R5,S5,P6
+NOV047,The Alchemist,Paulo Coelho,Novels,Literature & Fiction,R5,S5,P7
+NOV048,Purity: A Novel,Jonathan Franzen,Novels,Literature & Fiction,R5,S5,P8
+NOV049,Everything I Never Told You,Celeste Ng,Novels,Literature & Fiction,R5,S5,P9
+NOV050,A Little Life: A Novel,Hanya Yanagihara,Novels,Literature & Fiction,R5,S5,P10
+NOV051,Felicity: Poems,Mary Oliver,Novels,Literature & Fiction,R5,S6,P1
+NOV052,The Secret Chord: A Novel,Geraldine Brooks,Novels,Literature & Fiction,R5,S6,P2
+NOV053,The Great Gatsby,F. Scott Fitzgerald,Novels,Literature & Fiction,R5,S6,P3
+NOV054,The Art of Memoir,Mary Karr,Novels,Literature & Fiction,R5,S6,P4
+NOV055,The Incarnations: A Novel,Susan Barker,Novels,Literature & Fiction,R5,S6,P5
+NOV056,The Amber Keeper,Freda Lightfoot,Novels,Literature & Fiction,R5,S6,P6
+NOV057,I Capture the Castle,Dodie Smith,Novels,Literature & Fiction,R5,S6,P7
+NOV058,Celia's House,D.E. Stevenson,Novels,Literature & Fiction,R5,S6,P8
+NOV059,The Seven Sisters: A Novel,Lucinda Riley,Novels,Literature & Fiction,R5,S6,P9
+NOV060,The Pirate,Walter Scott,Novels,Literature & Fiction,R5,S6,P10
+GEN001,Vogue the Jewellery,Carol Woolton,General,"Crafts, Hobbies & Home",R6,S1,P1
+GEN002,The Art of Juliana Jewelry,Katerina Musetti,General,"Crafts, Hobbies & Home",R6,S1,P2
+GEN003,Jar Paris,Joel Rosenthal,General,"Crafts, Hobbies & Home",R6,S1,P3
+GEN004,Summer at Tiffany,Marjorie Hart,General,"Crafts, Hobbies & Home",R6,S1,P4
+GEN005,Cartier,Hans Nadelhoffer,General,"Crafts, Hobbies & Home",R6,S1,P5
+GEN006,Turquoise Jewelry,Nancy N. Schiffer,General,"Crafts, Hobbies & Home",R6,S1,P6
+GEN007,Buccellati,Vincent-Emmanuel Ragot,General,"Crafts, Hobbies & Home",R6,S1,P7
+GEN008,Signs of Our Times,John Margolies,General,"Crafts, Hobbies & Home",R6,S1,P8
+GEN009,H.J. Ward,David Saunders,General,"Crafts, Hobbies & Home",R6,S1,P9
+GEN010,Radios: The Golden Age,Philip Collins,General,"Crafts, Hobbies & Home",R6,S1,P10
+GEN011,Creole Feast,Nathaniel Burton,General,"Cookbooks, Food & Wine",R6,S1,P1
+GEN012,And Still I Cook,Leah Chase,General,"Cookbooks, Food & Wine",R6,S2,P2
+GEN013,One Good Dish,David Tanis,General,"Cookbooks, Food & Wine",R6,S2,P3
+GEN014,Chez Panisse Cooking,Paul Bertolli,General,"Cookbooks, Food & Wine",R6,S2,P4
+GEN015,Boulevard: The Cookbook,Nancy Oakes,General,"Cookbooks, Food & Wine",R6,S2,P5
+GEN016,The Tra Vigne Cookbook,Michael Chiarello,General,"Cookbooks, Food & Wine",R6,S2,P6
+GEN017,Agricola Cookbook,Josh Thomsen,General,"Cookbooks, Food & Wine",R6,S2,P7
+GEN018,The Pork Roll Cookbook,Jenna Pizzi,General,"Cookbooks, Food & Wine",R6,S2,P8
+GEN019,Joe: The Coffee Book,Jonathan Rubinstein,General,"Cookbooks, Food & Wine",R6,S2,P9
+GEN020,New York Street Food,Jacqueline Goossens,General,"Cookbooks, Food & Wine",R6,S2,P10
+GEN021,Designing Interactions,Bill Moggridge,General,Arts & Photography,R6,S3,P1
+GEN022,James Irvine,Deyan Sudjic,General,Arts & Photography,R6,S3,P2
+GEN023,Design and Violence,Anne-Marie Slaughter,General,Arts & Photography,R6,S3,P3
+GEN024,The Design of Future Things,Don Norman,General,Arts & Photography,R6,S3,P4
+GEN025,Munari's Books,Giorgio Maffei,General,Arts & Photography,R6,S3,P5
+GEN026,Tony Duquette,Wendy Goodman,General,Arts & Photography,R6,S3,P6
+GEN027,The Houseboat Book,Barbara Flanagan,General,Arts & Photography,R6,S3,P7
+GEN028,The English Room,Chippy Irvine,General,Arts & Photography,R6,S3,P8
+GEN029,Fashion Sketchbook,Bina Abling,General,Arts & Photography,R6,S3,P9
+GEN030,Emilio Pucci,Vanessa Friedman,General,Arts & Photography,R6,S3,P10
+GEN031,A Giraffe and a Half,Shel Silverstein,General,Education & Teaching,R6,S4,P1
+GEN032,Lying Up a Storm,Julia Cook,General,Education & Teaching,R6,S4,P2
+GEN033,Criminology: The Core,Larry J. Siegel,General,Education & Teaching,R6,S4,P3
+GEN034,Soda Pop Head,Julia Cook,General,Education & Teaching,R6,S4,P4
+GEN035,Criminal Investigation,Christine Hess Orthmann,General,Education & Teaching,R6,S4,P5
+GEN036,Current Psychotherapies,Danny Wedding,General,Education & Teaching,R6,S4,P6
+GEN037,Ricky Sticky Fingers,Julia Cook,General,Education & Teaching,R6,S4,P7
+GEN038,Criminal Procedure,Joel Samaha,General,Education & Teaching,R6,S4,P8
+GEN039,Criminal Law,Joel Samaha,General,Education & Teaching,R6,S4,P9
+GEN040,American Corrections,American Corrections,General,Education & Teaching,R6,S4,P10
+GEN041,StrengthsFinder 2.0,Tom Rath,General,"Health, Fitness & Dieting",R6,S5,P1
+GEN042,Man's Search for Meaning,Viktor E. Frankl,General,"Health, Fitness & Dieting",R6,S5,P2
+GEN043,My Fight / Your Fight,Ronda Rousey,General,"Health, Fitness & Dieting",R6,S5,P3
+GEN044,Go Ask Alice,Anonymous,General,"Health, Fitness & Dieting",R6,S5,P4
+GEN045,Drinking: A Love Story,Caroline Knapp,General,"Health, Fitness & Dieting",R6,S5,P5
+GEN046,The Steps We Took,Joe McQ,General,"Health, Fitness & Dieting",R6,S5,P6
+GEN047,Perfect Daughters,Robert Ackerman,General,"Health, Fitness & Dieting",R6,S5,P7
+GEN048,Beyond Denial,Patrick Caffrey,General,"Health, Fitness & Dieting",R6,S5,P8
+GEN049,"You drink, i die. . .",Daniel Meier,General,"Health, Fitness & Dieting",R6,S5,P9
+GEN050,The Missing,Andrew O'Hagan,General,"Health, Fitness & Dieting",R6,S5,P10
+GEN051,I'm Changing,Aisha Childers,General,"Health, Fitness & Dieting",R6,S6,P1
+GEN052,Unshattered Dreams,Paul Novello,General,"Health, Fitness & Dieting",R6,S6,P2
+GEN053,The Little Red Book,Anonymous,General,"Health, Fitness & Dieting",R6,S6,P3
+GEN054,Dry: A Memoir,Augusten Burroughs,General,"Health, Fitness & Dieting",R6,S6,P4
+GEN055,Came to Believe,AA Services,General,"Health, Fitness & Dieting",R6,S6,P5
+GEN056,Carry This Message,Joe McQ,General,"Health, Fitness & Dieting",R6,S6,P6
+GEN057,Dreamseller,Brandon Novak,General,"Health, Fitness & Dieting",R6,S6,P7
+GEN058,Tihkal: The Continuation,Alexander Shulgin,General,"Health, Fitness & Dieting",R6,S6,P8
+GEN059,And Drink I Did,Jay Keefe,General,"Health, Fitness & Dieting",R6,S6,P9
+GEN060,LUCKABILITY,Ben Carlsen,General,"Health, Fitness & Dieting",R6,S6,P10
+CM001,Bone,Jeff Smith,Comics,Fantasy,R7,S1,P1
+CM002,The Sandman,Neil Gaiman,Comics,Fantasy,R7,S1,P2
+CM003,Fables,Bill Willingham,Comics,Fantasy,R7,S1,P3
+CM004,Nimona,ND Stevenson,Comics,Fantasy,R7,S1,P4
+CM005,Monstress,Marjorie Liu,Comics,Fantasy,R7,S1,P5
+CM006,Nausicaä of the Valley of the Wind,Hayao Miyazaki,Comics,Fantasy,R7,S1,P6
+CM007,Saga,Brian K. Vaughan,Comics,Science Fiction,R7,S1,P7
+CM008,Akira,Katsuhiro Otomo,Comics,Science Fiction,R7,S1,P8
+CM009,Descender,Jeff Lemire,Comics,Science Fiction,R7,S1,P9
+CM010,Paper Girls,Brian K. Vaughan,Comics,Science Fiction,R7,S1,P10
+CM011,Planetes,Makoto Yukimura,Comics,Science Fiction,R7,S1,P1
+CM012,The Incal,Alexandro Jodorowsky,Comics,Science Fiction,R7,S2,P2
+CM013,Heartstopper,Alice Oseman,Comics,Romance,R7,S2,P3
+CM014,Bloom,Kevin Panetta,Comics,Romance,R7,S2,P4
+CM015,Orange,Ichigo Takano,Comics,Romance,R7,S2,P5
+CM016,A Sign of Affection,Suu Morishita,Comics,Romance,R7,S2,P6
+CM017,Laura Dean Keeps Breaking Up with Me,Mariko Tamaki,Comics,Romance,R7,S2,P7
+CM018,The Prince and the Dressmaker,Jen Wang,Comics,Romance,R7,S2,P8
+CM019,Monster,Naoki Urasawa,Comics,Thriller,R7,S2,P9
+CM020,Uzumaki,Junji Ito,Comics,Psychological Thriller,R7,S2,P10
+CM021,Blacksad,Juan Díaz Canales,Comics,Crime Thriller,R7,S3,P1
+CM022,Watchmen,Alan Moore,Comics,Political Thriller,R7,S3,P2
+CM023,The Nice House on the Lake,James Tynion IV,Comics,Mystery Thriller,R7,S3,P3
+CM024,Gotham Central,Ed Brubaker and Greg Rucka,Comics,Crime Thriller,R7,S3,P4
+CM025,Batman: Year One,Frank Miller,Comics,Superhero Action,R7,S3,P5
+CM026,Invincible,Robert Kirkman,Comics,Superhero Action,R7,S3,P6
+CM027,Kingdom Come,Mark Waid,Comics,Superhero Action,R7,S3,P7
+CM028,Ms. Marvel,G. Willow Wilson,Comics,Superhero Action,R7,S3,P8
+CM029,Spider-Man: Blue,Jeph Loeb,Comics,Superhero Romance,R7,S3,P9
+CM030,"X-Men: God Loves, Man Kills",Chris Claremont,Comics,Superhero Action,R7,S3,P10
